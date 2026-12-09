@@ -25,7 +25,7 @@ Cambridge, Massachusetts, United States
 - Established research partnerships with Google, Columbia, ETH Zurich, Agile Robots
 
 **Reinforcement Learning & Policy Execution**
-- Developed gradient-free RL enabling online learning with non-differentiable semantic reward functions (U.S. Patent pending, May 2025)
+- Developed gradient-free RL enabling online learning with non-differentiable semantic reward functions ([U.S. patent application US 2026/0387601 A1]({{ base_url }}/publication/2026-12-03-gradient-free-reinforcement-learning), published December 2026)
 - Created task definition framework that makes human demonstrations more learnable
 - Built ROS 2 interfaces and controllers for custom grippers using force/torque sensors
 

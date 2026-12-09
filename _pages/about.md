@@ -20,7 +20,7 @@ I'm a **Research Lead** at [Tutor Intelligence](https://tutorintelligence.com/),
 ### Selected Research
 
 - [**BRIDGE**]({{ base_url }}/publication/2026-07-14-bridge-state-gated-experts) combines handheld demonstrations with targeted teleoperation through state-gated diffusion policy experts for contact-rich manipulation. **Under review at ICRA 2027.**
-- [**Koala Gripper**]({{ base_url }}/publication/2026-08-20-koala-gripper) co-designs handheld and actuated grippers with matched geometry, sensing, and force transmission for dexterous manipulation learning. **Under review at IEEE Transactions on Robotics (T-RO).**
+- [**Koala Gripper**]({{ base_url }}/publication/2026-08-20-koala-gripper) co-designs handheld and actuated grippers with matched geometry, sensing, and force transmission for dexterous manipulation learning. **IEEE Robotics and Automation Letters, Early Access.**
 - [**DF1**]({{ base_url }}/publication/2026-07-13-df1-demo-quality) connects teleoperation, data curation, and policy training with human interventions to maintain demonstration quality at fleet scale. **RSS 2026 Workshop: It's the Demos.**
 
 ### Foundation Models & Large-Scale Training
@@ -41,7 +41,7 @@ I'm a **Research Lead** at [Tutor Intelligence](https://tutorintelligence.com/),
 
 - Won **1st place** at the [MineRL BASALT Competition](https://arxiv.org/abs/2112.03482) (NeurIPS 2021) for learning from human feedback, combining imitation learning, human preference data, and hierarchical knowledge engineering to solve tasks defined only by natural language descriptions
 - Developed [DIP-RL](https://arxiv.org/abs/2307.12158), a preference-based RL algorithm that leverages demonstrations to infer reward functions from human preferences (ICML 2023 Workshop)
-- Developed gradient-free RL enabling online learning with non-differentiable semantic reward functions (U.S. Patent pending, May 2025)
+- Developed gradient-free RL enabling online learning with non-differentiable semantic reward functions ([U.S. patent application US 2026/0387601 A1]({{ base_url }}/publication/2026-12-03-gradient-free-reinforcement-learning), published December 2026)
 
 ### Publications & Writing
 
